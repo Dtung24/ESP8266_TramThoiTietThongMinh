@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"name": "test",
+			"path": "../../../test"
+		},
+		{
+			"name": "WebServer",
+			"path": "../../WebServer"
+		},
+		{
+			"name": "WebServer_DHT11",
+			"path": ".."
+		}
+	],
+	"settings": {
+		"git.ignoreLimitWarning": true
+	}
+}
